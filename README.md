@@ -1,8 +1,10 @@
 # Backtesting Vault
 
-**154 trading ideas, tested honestly. 107 failed, 6 were withdrawn, 4 are on watch, 2 trade live.**
+**155 trading ideas, tested honestly. 108 failed, 6 were withdrawn, 4 are on watch, 2 trade live.**
 
 By Ayush Roy · [Open the live dashboard](https://royayush27.github.io/backtesting-vault/)
+
+[Study N1 on order flow before a Nasdaq breakout](https://royayush27.github.io/research-pipeline/7-closed/n1-order-flow-before-a-k8-entry.html) compared five filters with random skips. None showed a reliable improvement.
 
 ![Overview](overview.png)
 
@@ -16,7 +18,7 @@ The studies cover US and Indian stocks, options and futures: chart indicators, v
 
 | Tab | What it shows |
 |---|---|
-| Overview | How all 154 studies ended, a map of settings, one year replayed 2,000 ways, equity curves |
+| Overview | How all 155 studies ended, a map of settings, one year replayed 2,000 ways, equity curves |
 | Strategies | The 14 best ideas in detail, and a searchable archive of every study |
 | Lean Rules | Real trading days, and six strategies in plain words |
 | Tests | Eight pass/fail checks, a stress lab, a cost test, a placebo test, and results that later broke |
@@ -57,7 +59,7 @@ The exact settings of the two live strategies are private. Market data is not in
 ## Files
 
 - `index.html`: the whole dashboard in one file, with no libraries. It also works offline.
-- `studies.csv`: the list of 154 studies.
+- `studies.csv`: the list of 155 studies.
 - `OFL.txt`: licence of the Inter Tight font, which is embedded in the page.
 
 © 2026 Ayush Roy. All rights reserved, except the font.

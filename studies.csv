@@ -153,3 +153,4 @@ K2,30 Korean pairs,Korea,failed,The five selected pairs lost 8.2% once short sel
 K3,Korean ETF intraday rules,Korea,failed,Nothing reliable after costs.
 P1,Beyond the pass rate,Prop accounts,useful,"54 sizing policies, and the median attempt loses money in all of them."
 P2,When to buy an evaluation,Prop accounts,failed,Waiting for a good moment lowered net cash.
+N1,Order flow before a K8 entry,K8 engineering,failed,None of five filters reliably beat skipping the same number of trades at random. The small gain from exhaustion depended on avoiding one loss.
