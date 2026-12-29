@@ -1,0 +1,155 @@
+No,Idea,Topic,Result,Finding
+1,Close-to-close intraday momentum,NQ intraday,failed,Too small to pay even one tick of slippage.
+2,Month-end reversal on ES,Futures & macro,failed,"Passed the first five tests, but the return was mostly plain market exposure."
+3,Leveraged ETF rebalancing front-run,Futures & macro,failed,"Worked before 2020, then disappeared even as the funds grew."
+4,Crowded positioning extremes,Futures & macro,failed,Positioning data did not predict returns in the US or India.
+5,Upper-circuit fade at the next open,India,withdrawn,"Sharpe 3.7 on paper, but 44.5% of the shorts closed locked at the limit and could not be bought back."
+6,Short stocks entering the F&O ban,India,watch,"Strong for years, flat for the last 24 months. It also went flat in 2018-19 and came back. Dormant, not dead."
+7,Delivery spike plus breakout,India,failed,No edge after costs.
+8,Overnight-only momentum,India,failed,The nightly round trip costs about twice what the overnight move pays.
+10,US-driven Nifty gaps,India,failed,The gap already prices the US move.
+11,Third-Friday morning spike,Futures & macro,failed,The NQ morning drop looked real but missed the formal tests.
+12,Nifty premium selling,India,failed,Average premium did not cover the tail losses.
+13,Earnings double calendar,Earnings options,failed,Bid-ask spreads erase it in end-of-day data.
+14,Front-running 60/40 rebalancing,Futures & macro,failed,"A mild tilt, not a strategy."
+15,The overnight drift,Futures & macro,failed,Does not survive costs.
+16,Buy before bonus or split,India,withdrawn,The liquidity filter used information from after entry. Sharpe fell from 1.44 to 0.72 once fixed.
+17,Option-implied signals: spread and smirk,Equities,failed,No usable ranking.
+18,Noise-area momentum on Nifty,India,failed,The gross edge is real. Futures costs kill it.
+19,Expiry-day Nifty selling,India,failed,No reliable premium.
+20,"Earnings announcement premium, hedged",Equities,watch,"Works only since 2023, and lost money over 2020-22. Paper test running."
+21,Pre-earnings straddle,Earnings options,failed,"Volatility does rise into earnings, but the spread costs more."
+22,SPY put-writing,Options & volatility,failed,"The premium is real, but it failed the full protocol."
+23,Turn of the month,Futures & macro,failed,No stable effect on ES or NQ.
+24,Weekly reversal,Equities,failed,Depends on volatility and died in the held-out year.
+25,Pre-ex-dividend run-up,Equities,failed,Too small.
+26,Short stocks leaving F&O,India,failed,"Strong in 2010-18, gone after the 2019 settlement change."
+27,IPO lock-in expiry,India,failed,Nothing tradeable found.
+28,Single-stock futures carry,India,failed,Competed away by arbitrage funds after 2019.
+29,Treasury auction cycle,Futures & macro,failed,No tradeable pattern found.
+30,Results run-up,India,failed,"Real in small caps, but delivery costs eat it."
+31,Follow promoter buying,India,failed,"About +100 bp over 20 days, fading in 2025."
+32,Options-expiry cycle,Futures & macro,failed,No stable effect.
+33,Reversal in high-volatility weeks,Equities,failed,Lumpy and unreliable.
+34,K8 and momentum by gamma regime,Gamma & flow,failed,Gamma gating adds nothing to K8.
+35,Nifty expiry and closing flows,India,failed,About 1 bp of effect against 5 bp of cost.
+36,Opening-gap fade and pre-holiday longs,NQ intraday,failed,A few volatile years carry the result.
+37,Index inclusion and exclusion,India,failed,The rebound was a benchmark artefact.
+38,Nifty weekly volatility-inversion calendar,India,failed,Rare signals and a fat left tail.
+39,Selling the crush on Indian results,Earnings options,failed,"The median seller wins 10%, the average wins nothing."
+40,India results calendar,Earnings options,withdrawn,Passed on closing marks. The edge vanishes in contracts that really trade.
+41,US earnings calendar,Earnings options,failed,"Good at the midpoint, negative at realistic fills."
+42,"Two-stage calendar study, US and India",Earnings options,withdrawn,The India pass was closing-price noise.
+43,Volatility Vibes video rule,Earnings options,failed,"+25% a trade at the midpoint, all in names nobody can fill."
+44,"Too far, too fast: one-minute fade",NQ intraday,failed,"Negative in every era, even before costs."
+45,Ornstein-Uhlenbeck mean reversion,NQ intraday,failed,"No gross edge over about 10,000 trades a period."
+46,Opening-range deviation band,NQ intraday,failed,"Breakouts slightly positive, fades zero."
+47,Sustained-breakout momentum,NQ intraday,failed,Dilutes K8 instead of helping it.
+48,TheStrat setups,NQ intraday,failed,All three families fail.
+49,Opening-drive fade,NQ intraday,failed,"Fading loses. Following the drive works better, which led to study 53."
+50,QQQ and NQ opening divergence,NQ intraday,failed,They move together at one minute. The gap predicts nothing.
+51,"Support, resistance and pullbacks",NQ intraday,failed,About zero at every level type.
+52,Measured moves and order blocks,NQ intraday,failed,No edge.
+53,"Opening drive, no stop",NQ intraday,paper,"Sharpe 0.81 on NQ since 2019. Faded on ES, lost on RTY."
+54,GARCH-scaled noise band,K8 engineering,failed,No improvement over a simple average.
+55,HAR-scaled noise band,K8 engineering,failed,"Looked better, then turned out to be luck."
+56,Why K8 had a flat year,K8 engineering,useful,A fixed $400 profit stop was cutting the winners.
+57,Daily profit stop,K8 engineering,useful,No single setting won in every period.
+K8,K8 noise-area momentum,K8 engineering,live,"Sharpe 1.52 since 2019, positive in 8 of 8 years, NQ only."
+58,Topstep 50K strategy search,Prop accounts,failed,Expected value is negative after evaluation fees.
+59,Machine learning day filter and direction,NQ intraday,failed,"AUC 0.514: real, but too small to trade."
+60,17 simple entries by 8 exits,NQ intraday,failed,Wider targets raise the payoff and cut the win rate by the same amount.
+61,Volume at support and resistance,NQ intraday,failed,Volume barely predicts follow-through. Fake levels did as well.
+62,One-minute market structure,NQ intraday,failed,"180 variants, none work."
+63,"Discretionary scalping, turned into rules",NQ intraday,failed,Fades lose even before costs.
+64,The exact opposite of those scalps,NQ intraday,failed,Costs at 4-5 trades a day are too high.
+65,How wide should a stop be?,NQ intraday,useful,Wider stops help trend following and hurt fading.
+66,OpenMarket indicator catalogue,Indicators,failed,"11,276 variants, best corrected p 0.98."
+67,TradingView built-ins and community scripts,Indicators,failed,"11,268 variants, best corrected p 0.99."
+68,VWAP and EMA 9 cross,Indicators,failed,None of 144 variants made money in-sample.
+69,Trend Signals Toolkit,Indicators,failed,"1,260 variants. The best one is K8's idea again."
+70,ICT killzones,Indicators,failed,Liquidity sweeps lose at every level.
+71,Two-model research team,NQ intraday,useful,"A process test: blind proposals, hostile review, frozen rules."
+72,Follow the 08:30 news move,NQ intraday,failed,Stopped in-sample. The cash open has already absorbed the news.
+73,Pre-open gates for K8,K8 engineering,failed,Skipping quiet nights helped in-sample and hurt afterwards.
+74,"K8 on ES, RTY, oil and gold",K8 engineering,failed,The edge is specific to NQ.
+75,Opening drive before 2019,NQ intraday,useful,"Positive in 2010-18, but 75% of the profit came in 2018."
+76,"Initial balance, pre-market and ADR levels",NQ intraday,failed,The ADR breakout failed when its sealed years were opened.
+77,K8 versions compared,K8 engineering,useful,All versions are the same strategy. K8 has the best drawdown.
+78,Sizing K8 for a 50K evaluation,Prop accounts,useful,No dynamic rule beat a fixed size. Bigger mostly fails faster.
+79,VXN rule-of-16 band,K8 engineering,failed,The realised band is better.
+80,VXN swing trading on NQ,Options & volatility,failed,Nothing beats holding.
+81,VIX and VXN filters on K8,K8 engineering,failed,"Longs-only in calm markets looked best, not significant."
+82,Independent review of the calendars,Earnings options,useful,Overturned the earlier India passes.
+83,"Video strategy, US and India",Earnings options,failed,Real quotes: -24% of the debit.
+84,"Tight-spread straddle, rebuilt",Earnings options,withdrawn,The old data dropped the big losing moves.
+85,"39 lucymatos scripts, as strategies",Indicators,failed,0 of 211 picks pass.
+86,Larry Williams volatility breakout,Indicators,failed,"Replicates, but it is K8's edge with three times the drawdown."
+87,Every strategy on the Algovibes channel,Indicators,failed,"390 videos, 51 strategies, 0 pass everything."
+87b,"12-month stock momentum, top 10",India,lead,"Sharpe 0.97 since 2019, but alpha over the market is only t 1.7."
+87c,Bitcoin 55/20 trend,Futures & macro,lead,"Sharpe 1.18 since 2019, stalled since 2025."
+88,"Longs only, or keep the shorts?",K8 engineering,useful,Keep them. K8's shorts earn even in uptrends.
+89,Confluence Suite,Indicators,failed,"1,470 versions, none beats luck."
+90,"39 scripts, as information",Indicators,useful,"Six carry something usable, 14 can be skipped."
+90b,First gap after the open,NQ intraday,watch,"Up in all 8 years since 2019, but fails at older, higher costs. Paper test running."
+91,Morning A+B,NQ intraday,live,"Sharpe 1.07 since 2019. Overlaps K8, and came from 1,536 versions."
+92,Which option levels matter?,Gamma & flow,useful,Expected range is fair. Option walls do not hold price.
+93,One options dashboard,Gamma & flow,useful,"Options show size, not direction."
+94,Option-implied day size on K8,K8 engineering,failed,Doubling on big days lowers the pass rate.
+95,Three gamma regime rules,Gamma & flow,failed,Fading a one-sigma move loses in every period.
+96,ES breakouts near zero gamma,Gamma & flow,failed,"Passed the written test, but too small and rare to trade."
+97,Signed option flow on K8,Gamma & flow,failed,K8 did better on days that disagreed with the flow.
+98,All 14 option Greeks,Gamma & flow,failed,0 of 28 predict direction.
+99,Same-day QQQ straddles by gamma,Gamma & flow,failed,"Worked in 2023-26, lost on fresh 2018-22 data."
+100,NQ volatility forecast,Forecasting,useful,Feeds the daily size forecast. No trading edge.
+101,Sixteen new ideas,Futures & macro,failed,0 of 16 pass across 147 settings.
+101b,Max pain in expiry week,India,lead,"Sharpe 1.00, but it needs about 84 stock futures."
+102,Five trades built on volatility,Forecasting,failed,None earned a place in the plan.
+103,What the first hour adds,Forecasting,useful,"Cuts forecast loss by 10.7%, then 14.3% later."
+104,Can we forecast a clean trend day?,Forecasting,failed,"AUC near 0.5. Size is predictable, smoothness is not."
+105,When will volatility arrive?,Forecasting,useful,Half-hour updates cut forecast loss by about 26-30%.
+106,Option-implied stop on K8,K8 engineering,paper,Past replay does not support it. Forward test runs anyway.
+107,The full live stack,K8 engineering,useful,K8 with A+B: Sharpe 1.50 against 1.39. The gain is not proven.
+108,Drift after clinical trial results,Biopharma,failed,Winners fall after the news. Not tradeable.
+109,Shorting trial winners and losers,Biopharma,failed,Both follow-up leads failed.
+110,Option data around trial readouts,Biopharma,useful,"Free data had usable prices for only 23 of 1,179 events."
+111,Currency fix pattern,Futures & macro,failed,"Visible in 2015-19, gone in 2020-26."
+112,Gold into the London auction,Futures & macro,paper,A real dip (t 15 since 2010) with a very thin profit.
+113,Nasdaq closing imbalance on NQ,Gamma & flow,failed,The lead was dropped after study 114.
+114,NYSE imbalance on ES,Gamma & flow,failed,The untouched rule did not repeat.
+113b,16 biotech stock ideas,Biopharma,failed,0 of 16 pass.
+113c,Biotech fund dips (IBB),Biopharma,lead,"Sharpe 0.76, but it was the best of 21 funds."
+115,K8 on 14 Apex accounts,Prop accounts,useful,Account rules matter more than size. The inactivity rule is the trap.
+116,Straddles around trial readouts,Biopharma,failed,22% too cheap at the midpoint. The spread takes it.
+117,Forced-flow hunt,Futures & macro,failed,"About 240,000 clock cells checked, nothing tradeable."
+118,Nikkei close and leveraged funds,Futures & macro,failed,+1.4 bp against 2.2 bp of cost.
+119,Month-end Treasuries,Futures & macro,failed,Zero before costs.
+120,Copper into the LME price,Futures & macro,failed,"A real fall, now smaller than its cost."
+121,A wider hunt for another K8,Futures & macro,failed,Thousands of rules on 16 markets. It only rediscovers K8.
+121b,Biopharma model council,Biopharma,failed,0 of 16 written tests pass.
+122,Hawkes order-flow model,Gamma & flow,failed,"Orders do trigger orders, but it cannot be traded."
+123,Fair-price video rules,NQ intraday,failed,"Lost after costs, and passed less often than a coin flip."
+124,Sell dear same-day SPX straddles,Options & volatility,withdrawn,"+7.4% a trade where it was found, -11.9% on 76 unseen trades."
+125,The edge exam,Methods,useful,"14 survivors, 8 checks. Two earlier passes withdrawn."
+126,What can be traded now?,Methods,useful,"Two live rules, both the same NQ edge."
+127,Reverse splits and warrant deals,Biopharma,failed,The profit is in stocks with no shares to borrow.
+127b,80% range bands,Forecasting,useful,"Coverage is right (80-81%), but the bands are no narrower."
+128,Forecasting volatility jumps,Forecasting,useful,Alerts hit 55.5% of the time against an 18.4% base rate.
+129,Rolling forecast on K8,K8 engineering,failed,No version earned an upgrade.
+130,Large prints and what follows,Gamma & flow,failed,"More activity, no direction."
+131,Sizing the SPX straddle,Options & volatility,useful,0 of 5 dynamic rules beat plain fixed risk.
+132,Robust test of the paper trades,Methods,useful,"Straddle, ADR and first gap fail."
+133,Tighter wings and stops,Options & volatility,failed,0 of 7 versions help.
+134,ADR breakout before 10:00,NQ intraday,lead,"Works on NQ and ES, zero on RTY. About 16 trades a year."
+135,Five Quantpedia classics,Equities,failed,0 of 5 beat holding after their source study.
+137,69 more published strategies,Equities,failed,Average edge fell from 5.7% a year to 1.1%.
+137b,Momentum with volume,Equities,failed,"t 4.2 with free borrowing, -0.3 at real borrow fees."
+138,Whose fear is overpriced?,Options & volatility,useful,The ranking is real at the midpoint (t 7.0). The spread eats it.
+139,Discounted healthcare funds,Biopharma,paper,+2.2% a year at real quotes. Only closing-auction orders are still open.
+139b,Biopharma takeovers,Biopharma,failed,-0.2% a deal over 124 deals.
+E1,"Weekly earnings straddle, 2020-26",Earnings options,failed,"+3.0% before costs, -3.5% after. The crush is real and priced in."
+K1,Samsung and SK Hynix pair,Korea,watch,"Up since short selling reopened in 2025, but only near one setting. Paper test running."
+K2,30 Korean pairs,Korea,failed,The five selected pairs lost 8.2% once short selling reopened.
+K3,Korean ETF intraday rules,Korea,failed,Nothing reliable after costs.
+P1,Beyond the pass rate,Prop accounts,useful,"54 sizing policies, and the median attempt loses money in all of them."
+P2,When to buy an evaluation,Prop accounts,failed,Waiting for a good moment lowered net cash.
